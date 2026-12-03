@@ -46,7 +46,7 @@ h1{font-size:1.5rem;font-weight:800;margin-bottom:10px}
   <div class="ticker"><span>🟢</span> <b>Rafael Souza</b> (Fortaleza/CE) — CNH C garantiu vaga há 12 min</div>
 
   <div class="lbl">COMO FICARIA (MESMO LAYOUT + FOTO)</div>
-  <div class="ticker"><picture><source type="image/avif" srcset="fotos/m1.avif"><source type="image/webp" srcset="fotos/m1.webp"><picture><source type="image/avif" srcset="fotos/m1.avif"><source type="image/webp" srcset="fotos/m1.webp"><img<img<img class="t-ava" src="fotos/m1.jpg"> width="480" height="480" alt="Veículo pesado em operação"{lazy_h}></picture> width="480" height="480" fetchpriority="high" loading="eager" decoding="async"></picture> <span>🟢</span> <b>João Pedro</b> (Belo Horizonte/MG) — CNH E garantiu vaga há 7 min</div>
+  <div class="ticker"><picture><img src="fotos/m1.jpg" width="480" height="480" alt="Veículo pesado em operação" loading="lazy" decoding="async"></picture> <span>🟢</span> <b>João Pedro</b> (Belo Horizonte/MG) — CNH E garantiu vaga há 7 min</div>
   <div class="ticker"><span class="t-init">R·S</span> <span>🟢</span> <b>Rafael Souza</b> (Fortaleza/CE) — CNH C garantiu vaga há 23 min</div>
   <div class="ticker"><span class="t-init">A·F</span> <span>🟢</span> <b>Antônio Ferreira</b> (Recife/PE) — CNH D garantiu vaga há 31 min</div>
   <p class="note">O retrato da primeira linha já está pronto. As duas linhas de baixo mostram o <b>espaço exato</b> que a foto de cada motorista vai ocupar quando tiver o conjunto completo de rostos — ou fotos reais autorizadas dos seus contratados (se você mandar, uso elas no lugar; fica ainda mais forte).</p>
@@ -62,7 +62,7 @@ var feed=[["João Pedro","Belo Horizonte/MG","E"],["Rafael Souza","Fortaleza/CE"
 var el=document.getElementById("sim"),i=0;
 function draw(){
   var f=feed[i%feed.length];
-  el.innerHTML='<picture><source type="image/avif" srcset="fotos/m1.avif"><source type="image/webp" srcset="fotos/m1.webp"><picture><source type="image/avif" srcset="fotos/m1.avif"><source type="image/webp" srcset="fotos/m1.webp"><img<img<img class="t-ava" src="fotos/m1.jpg"> width="480" height="480" alt="Veículo pesado em operação"{lazy_h}></picture> width="480" height="480" loading="lazy" decoding="async"></picture> <span>🟢</span> <b>'+f[0]+'</b> ('+f[1]+') — CNH '+f[2]+' garantiu vaga há '+(2+Math.floor(Math.random()*25))+' min';
+  el.innerHTML='<picture><img src="fotos/m1.jpg" width="480" height="480" alt="Veículo pesado em operação" loading="lazy" decoding="async"></picture> <span>🟢</span> <b>'+f[0]+'</b> ('+f[1]+') — CNH '+f[2]+' garantiu vaga há '+(2+Math.floor(Math.random()*25))+' min';
   el.classList.remove("swap");void el.offsetWidth;el.classList.add("swap");
   i++;
 }
